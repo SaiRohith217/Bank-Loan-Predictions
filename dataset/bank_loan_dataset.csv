@@ -1,0 +1,33 @@
+
+CustomerID,FullName,Age,Gender,MaritalStatus,Dependents,Education,EmploymentType,EmploymentYears,AnnualIncome,MonthlyIncome,CreditScore,CIBILScore,ExistingLoans,LoanAmount,LoanTermMonths,InterestRate,LoanPurpose,PropertyArea,PropertyValue,DebtToIncomeRatio,SavingsBalance,CheckingBalance,CreditCardBalance,PreviousDefaults,AccountAgeYears,Collateral,LoanStatus
+1001,Rahul Sharma,28,Male,Single,0,Graduate,Salaried,3,480000,40000,720,730,1,250000,36,10.5,Personal,Urban,0,0.25,60000,25000,12000,No,5,No,Approved
+1002,Priya Reddy,35,Female,Married,2,Postgraduate,Salaried,10,960000,80000,790,800,1,500000,60,9.2,Home,Urban,2500000,0.32,180000,60000,5000,No,8,Yes,Approved
+1003,Amit Kumar,24,Male,Single,0,Graduate,Self-Employed,2,360000,30000,640,650,0,180000,24,12.5,Education,Rural,0,0.45,25000,8000,15000,Yes,2,No,Rejected
+1004,Sneha Patel,42,Female,Married,1,Postgraduate,Business,15,1800000,150000,825,835,2,900000,84,8.5,Business,Urban,6000000,0.28,550000,180000,20000,No,12,Yes,Approved
+1005,Vikram Singh,31,Male,Married,2,Graduate,Salaried,7,720000,60000,705,710,1,350000,48,10.0,Car,Semi-Urban,0,0.30,90000,30000,10000,No,6,No,Approved
+1006,Anjali Verma,26,Female,Single,0,Graduate,Salaried,2,300000,25000,610,620,0,150000,24,13.0,Personal,Rural,0,0.48,15000,5000,8000,Yes,2,No,Rejected
+1007,Rohit Gupta,38,Male,Married,3,Postgraduate,Government,12,1200000,100000,810,820,2,650000,72,8.8,Home,Urban,4200000,0.27,320000,120000,6000,No,10,Yes,Approved
+1008,Keerthi Nair,29,Female,Single,0,Graduate,Salaried,5,540000,45000,690,700,1,220000,36,11.0,Car,Semi-Urban,0,0.34,50000,18000,9000,No,4,No,Approved
+1009,Suresh Rao,47,Male,Married,2,Doctorate,Business,20,2400000,200000,840,850,3,1200000,120,7.5,Business,Urban,8500000,0.22,700000,250000,15000,No,15,Yes,Approved
+1010,Meghana Das,23,Female,Single,0,Graduate,Student,0,180000,15000,580,590,0,100000,18,14.5,Education,Rural,0,0.55,10000,2000,4000,Yes,1,No,Rejected
+1011,Arjun Rao,33,Male,Married,1,Graduate,Salaried,8,840000,70000,760,770,1,450000,60,9.5,Home,Semi-Urban,3000000,0.29,160000,45000,7000,No,7,Yes,Approved
+1012,Divya Menon,30,Female,Single,0,Postgraduate,Self-Employed,6,660000,55000,715,725,0,300000,48,10.8,Business,Urban,1000000,0.31,120000,40000,6000,No,5,Yes,Approved
+1013,Karthik Reddy,41,Male,Married,2,Graduate,Business,14,1500000,125000,800,810,2,850000,96,8.9,Business,Urban,5000000,0.26,450000,150000,10000,No,11,Yes,Approved
+1014,Lakshmi Devi,27,Female,Single,0,Graduate,Salaried,3,420000,35000,650,660,0,200000,36,12.2,Personal,Semi-Urban,0,0.40,35000,12000,5000,No,3,No,Rejected
+1015,Manoj Kumar,36,Male,Married,2,Postgraduate,Government,11,1080000,90000,785,795,1,600000,72,9.1,Home,Urban,3800000,0.30,250000,85000,9000,No,9,Yes,Approved
+1016,Nisha Gupta,29,Female,Married,1,Graduate,Salaried,5,600000,50000,740,745,0,275000,48,10.1,Home,Semi-Urban,1800000,0.29,100000,35000,6000,No,4,Yes,Approved
+1017,Ramesh Kumar,50,Male,Married,3,Graduate,Business,22,2200000,183333,845,850,2,1000000,120,7.9,Business,Urban,9000000,0.20,850000,320000,12000,No,18,Yes,Approved
+1018,Pooja Singh,25,Female,Single,0,Graduate,Salaried,2,360000,30000,630,635,0,175000,24,12.8,Education,Rural,0,0.47,20000,7000,4000,Yes,2,No,Rejected
+1019,Ajay Patel,39,Male,Married,2,Postgraduate,Government,13,1320000,110000,805,810,1,700000,84,8.7,Home,Urban,5200000,0.25,380000,140000,7000,No,11,Yes,Approved
+1020,Shruthi Rao,32,Female,Married,1,Graduate,Salaried,8,780000,65000,755,760,1,400000,60,9.8,Car,Semi-Urban,0,0.30,140000,50000,8000,No,7,No,Approved
+1021,Deepak Verma,27,Male,Single,0,Graduate,Self-Employed,3,420000,35000,670,675,0,210000,36,11.7,Personal,Rural,0,0.41,45000,15000,9000,No,3,No,Rejected
+1022,Kavya Iyer,34,Female,Married,2,Postgraduate,Salaried,9,1020000,85000,790,795,1,550000,72,8.9,Home,Urban,3400000,0.27,220000,70000,6000,No,8,Yes,Approved
+1023,Vivek Joshi,31,Male,Single,0,Graduate,Salaried,6,660000,55000,730,735,0,300000,48,10.4,Car,Semi-Urban,0,0.33,90000,28000,7000,No,5,No,Approved
+1024,Neha Kapoor,28,Female,Single,0,Graduate,Salaried,4,510000,42500,690,695,0,240000,36,11.2,Personal,Urban,0,0.35,70000,22000,5000,No,4,No,Approved
+1025,Sanjay Rao,44,Male,Married,2,Doctorate,Business,18,1980000,165000,830,835,2,950000,96,8.1,Business,Urban,7600000,0.23,620000,210000,14000,No,14,Yes,Approved
+1026,Asha Rani,26,Female,Single,0,Graduate,Student,1,240000,20000,600,610,0,120000,24,13.5,Education,Rural,0,0.52,12000,3000,3000,Yes,1,No,Rejected
+1027,Harish Nair,37,Male,Married,2,Government,Government,12,1140000,95000,795,800,1,620000,72,9.0,Home,Semi-Urban,4100000,0.28,280000,90000,8500,No,10,Yes,Approved
+1028,Swathi Reddy,30,Female,Married,1,Postgraduate,Salaried,7,840000,70000,770,775,1,450000,60,9.6,Car,Urban,0,0.29,170000,52000,6500,No,6,No,Approved
+1029,Naveen Kumar,29,Male,Single,0,Graduate,Self-Employed,5,540000,45000,680,685,1,260000,48,11.5,Business,Semi-Urban,800000,0.38,60000,20000,10000,No,5,Yes,Approved
+1030,Bhavya Sharma,24,Female,Single,0,Graduate,Salaried,1,300000,25000,620,625,0,150000,24,13.2,Personal,Rural,0,0.50,18000,6000,4500,Yes,2,No,Rejected
+

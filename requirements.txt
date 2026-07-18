@@ -1,0 +1,15 @@
+streamlit
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+plotly-express
+scikit-learn
+joblib
+streamlit-option-menu
+streamlit-extras
+missingno
+fpdf
+openpyxl
+scipy
